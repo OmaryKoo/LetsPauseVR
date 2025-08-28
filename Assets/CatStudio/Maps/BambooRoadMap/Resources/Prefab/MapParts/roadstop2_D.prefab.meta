@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5dd5d1fa8a95c6c48acb8ed0def7c3ff
+timeCreated: 1491291529
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/MapParts/roadstop2_D.prefab
+  uploadId: 414555

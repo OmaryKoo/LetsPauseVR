@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/MountainScene.unity
+    guid: 1e3af9dfa8fada44cb1d20d1de66ebfb
+  - enabled: 1
+    path: Assets/Scenes/IslandsScene.unity
+    guid: 85c4c9f842cd44b4c9ce72fb359ba7bc
+  - enabled: 1
+    path: Assets/Scenes/IntroScene.unity
+    guid: 9cc6ed6ffd098114b9fbf9b24db232cf
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 5656ca3cb0759cc41bbe99b817d3a858, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 2739ee2e14abaf94a83f72847a632e7f, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 9390503fd7ee19e4f9da43ca0b6d05a6, type: 2}
+  m_UseUCBPForAssetBundles: 0

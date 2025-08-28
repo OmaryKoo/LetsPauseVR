@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 39a7254e6ff606a48a765eca5ef01d97
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Materials/SmallStudioHDRI.mat
+  uploadId: 767773

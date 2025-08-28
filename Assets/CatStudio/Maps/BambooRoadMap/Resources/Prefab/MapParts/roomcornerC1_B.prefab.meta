@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ad0574de2e671184697d0c62dc341453
+timeCreated: 1490927933
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/MapParts/roomcornerC1_B.prefab
+  uploadId: 414555

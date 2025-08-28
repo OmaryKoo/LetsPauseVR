@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 64b57cd35a8a54742a50b4b80ffb32c1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Prefabs/Turntable.prefab
+  uploadId: 767773

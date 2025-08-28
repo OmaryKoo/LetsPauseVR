@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 567c4bfbb3652144facc2f999045a94f
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/DemoScene/Turntable.unity
+  uploadId: 767773

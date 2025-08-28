@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: d8d02e9534527465985612a14029e1b2
+timeCreated: 1529129453
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120978
+  packageName: Simple Teleport Target Effect
+  packageVersion: 1.2
+  assetPath: Assets/SimpleTeleportEffect/Materials/UnlitColor.mat
+  uploadId: 480930

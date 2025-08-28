@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9b391058be57e5b4eb431c586152084d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Animations/TurntableAnimation.controller
+  uploadId: 767773

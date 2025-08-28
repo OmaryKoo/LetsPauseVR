@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: aa63b65441003ff4c893dc235a4b242c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/DemoScene/Turntable/LightingData.asset
+  uploadId: 767773

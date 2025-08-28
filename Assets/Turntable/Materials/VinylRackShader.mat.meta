@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8e602d07153eed54e83f102467fe223d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Materials/VinylRackShader.mat
+  uploadId: 767773

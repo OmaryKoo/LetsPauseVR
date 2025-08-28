@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0048e02a9c8447b4e831eb149acbe488
+timeCreated: 1526286147
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: -1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/Effects/eff_bambooroadmap_warp.prefab
+  uploadId: 414555

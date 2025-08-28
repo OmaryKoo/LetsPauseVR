@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 89cdd4326e8597b4ab9968bc891c6da5
+timeCreated: 1491965341
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Model/Materials/bambooshoot01_mat.mat
+  uploadId: 414555

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 350f19a543d52b145bcfc27a949dc5e1
+timeCreated: 1490927939
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/MapParts/roomwall1_A.prefab
+  uploadId: 414555

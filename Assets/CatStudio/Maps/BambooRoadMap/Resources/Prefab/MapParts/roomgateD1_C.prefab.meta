@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 059f6874c5ab3bc4abaf8fdd7fcac435
+timeCreated: 1492757081
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/MapParts/roomgateD1_C.prefab
+  uploadId: 414555

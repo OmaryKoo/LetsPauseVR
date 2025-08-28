@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 53500130bcdf1594e9b9fec656c4a4fb
+timeCreated: 1490927925
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/MapParts/goal1_A.prefab
+  uploadId: 414555

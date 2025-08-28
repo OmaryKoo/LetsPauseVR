@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5bca55c65d1531f4d9350ca1e13316ca
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120978
+  packageName: Simple Teleport Target Effect
+  packageVersion: 1.2
+  assetPath: Assets/SimpleTeleportEffect/Prefabs_urp/SimpleTeleportTarget_rect.prefab
+  uploadId: 480930

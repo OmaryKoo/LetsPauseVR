@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 20c18209097deed49b013ab67a6a6d1d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Animations/NeedleDown.controller
+  uploadId: 767773

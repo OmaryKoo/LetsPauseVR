@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7a46b617ae2b11247a2914a87d946b0f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Prefabs/Amplifier.prefab
+  uploadId: 767773

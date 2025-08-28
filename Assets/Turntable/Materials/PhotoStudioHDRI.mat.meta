@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1797f09b5ded3944e995fbf3d260b34b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Materials/PhotoStudioHDRI.mat
+  uploadId: 767773

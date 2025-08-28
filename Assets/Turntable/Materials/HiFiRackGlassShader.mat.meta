@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 78a38bf7a0f943d418b52cc36042ffb7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Materials/HiFiRackGlassShader.mat
+  uploadId: 767773

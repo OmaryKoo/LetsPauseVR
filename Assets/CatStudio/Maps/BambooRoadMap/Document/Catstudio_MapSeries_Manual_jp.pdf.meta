@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1fc36784ea82dbd42a280418a111277c
+timeCreated: 1526366558
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Document/Catstudio_MapSeries_Manual_jp.pdf
+  uploadId: 414555

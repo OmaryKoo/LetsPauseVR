@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 656edc4a66f546148a1382c702df1d1c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Prefabs/VinylRack.prefab
+  uploadId: 767773

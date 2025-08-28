@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ba1d47020b4c0674bb5974ba7c0d86a8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2655988077585873504
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 272511
+  packageName: Interior Japanese Bedroom
+  packageVersion: 1.0
+  assetPath: Assets/JapaneseRoom_V01/FbxMeshes/FBXImporter.preset
+  uploadId: 638208

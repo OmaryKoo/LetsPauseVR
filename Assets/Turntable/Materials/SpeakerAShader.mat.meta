@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 504495b9ba35fee40ac93bb25b7f4191
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Materials/SpeakerAShader.mat
+  uploadId: 767773

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 611b667f24d80854d951fe0121cef3aa
+timeCreated: 1490927942
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/MapParts/roomflat1_B.prefab
+  uploadId: 414555

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 407b4f4e6e2b6f048b18e121b7654dee
+timeCreated: 1490594776
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Model/Materials/bamboofence_mat.mat
+  uploadId: 414555

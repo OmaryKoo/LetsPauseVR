@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: dfdd7b672dd68cb4c9bdfac7e0168c79
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Prefabs/HiFiRack.prefab
+  uploadId: 767773

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6d867eb8d93452f45aeeed7c26d45b92
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120978
+  packageName: Simple Teleport Target Effect
+  packageVersion: 1.2
+  assetPath: Assets/SimpleTeleportEffect/Prefabs_urp/SimpleTeleportTarget_circle_3.prefab
+  uploadId: 480930

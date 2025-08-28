@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1102f45af6ae1794f815c938b56a74c9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120978
+  packageName: Simple Teleport Target Effect
+  packageVersion: 1.2
+  assetPath: Assets/SimpleTeleportEffect/Materials_urp/Teleport_Cylinder.mat
+  uploadId: 480930

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0e568e2895711d24490f36bbe4b18f94
+timeCreated: 1490856859
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/MapParts/curve1_D.prefab
+  uploadId: 414555

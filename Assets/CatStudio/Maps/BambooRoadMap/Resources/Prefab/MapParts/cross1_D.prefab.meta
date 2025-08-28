@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7024e3ab7b2bd13498941e52f0069854
+timeCreated: 1490857059
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/MapParts/cross1_D.prefab
+  uploadId: 414555

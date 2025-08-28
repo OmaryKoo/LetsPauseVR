@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a84aca5308f9a8349ae9742fd8806d28
+timeCreated: 1526633606
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/Objects/distantview150m.prefab
+  uploadId: 414555

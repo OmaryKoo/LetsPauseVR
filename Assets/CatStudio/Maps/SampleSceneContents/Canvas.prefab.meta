@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f159234b145fe54418264fa1e02e4591
+timeCreated: 1454031416
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/SampleSceneContents/Canvas.prefab
+  uploadId: 414555

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9958df5d16c1eff43abd1317dfb42649
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 245342
+  packageName: Basic Keypad
+  packageVersion: 1.0
+  assetPath: Assets/Puzzles/keyboard/Prefabs/keyboard.prefab
+  uploadId: 627508

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d97a543b2984abd4687f45d6f5d99cd4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120978
+  packageName: Simple Teleport Target Effect
+  packageVersion: 1.2
+  assetPath: Assets/SimpleTeleportEffect/RenderPipeline/New Universal Render Pipeline
+    Asset_Renderer.asset
+  uploadId: 480930

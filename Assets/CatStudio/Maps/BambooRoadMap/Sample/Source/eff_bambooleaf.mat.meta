@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a292a69ffef1a4e45bf04d1d294707ad
+timeCreated: 1493360972
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Sample/Source/eff_bambooleaf.mat
+  uploadId: 414555

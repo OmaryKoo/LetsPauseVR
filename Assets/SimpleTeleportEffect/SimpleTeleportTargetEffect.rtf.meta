@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 7e81fe337053f4da782b54010497efca
+timeCreated: 1530543937
+licenseType: Store
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 120978
+  packageName: Simple Teleport Target Effect
+  packageVersion: 1.2
+  assetPath: Assets/SimpleTeleportEffect/SimpleTeleportTargetEffect.rtf
+  uploadId: 480930

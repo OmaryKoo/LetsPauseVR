@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 79c6f93a6c83bc141842f53553cf0798
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 245342
+  packageName: Basic Keypad
+  packageVersion: 1.0
+  assetPath: Assets/Puzzles/keyboard/script/Keyboard_Controller.cs
+  uploadId: 627508

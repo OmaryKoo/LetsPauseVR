@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 33fba889afc94264488d3a7400d0c3d9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Prefabs/SpeakerB.prefab
+  uploadId: 767773

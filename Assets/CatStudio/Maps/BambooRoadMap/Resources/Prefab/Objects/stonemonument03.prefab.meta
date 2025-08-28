@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3c21b516188499d42b7ca9aacdb06fde
+timeCreated: 1491203422
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 90221
+  packageName: Bamboo Road Map
+  packageVersion: 1.2.0.0
+  assetPath: Assets/CatStudio/Maps/BambooRoadMap/Resources/Prefab/Objects/stonemonument03.prefab
+  uploadId: 414555

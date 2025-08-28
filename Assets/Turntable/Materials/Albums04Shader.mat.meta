@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f2eaecded7f52dd4b808d51501739a79
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 257118
+  packageName: Turntable / HiFi System
+  packageVersion: 4.0
+  assetPath: Assets/Turntable/Materials/Albums04Shader.mat
+  uploadId: 767773
